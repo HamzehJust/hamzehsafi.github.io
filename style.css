@@ -1,0 +1,73 @@
+/*Style whole page */
+body{
+font-family: 'Poppins', sans-serif;
+background-color: #f4f4f4;
+margin: 20px;
+}
+
+/* Main title */
+h1{
+color: #003366;
+}
+
+/* Section titles */
+h2{
+color: #333333;
+}
+
+/* Menu bar at the top */
+nav{
+background-color: #003366;
+padding: 10px;
+margin-bottom: 20px;
+}
+
+/* Links inside the menu */
+nav a{
+color: white;
+text-decoration: none;
+margin-right: 15px;
+font-weight: bold;
+}
+
+/* Underline link when mouse is over it */
+nav a:hover{
+text-decoration: underline;
+}
+
+/* Style for my photo */
+img{
+border: 2px solid #333;
+border-radius: 5px;
+margin-top: 10px;
+}
+
+/* Table For tools/languages */
+table{
+border-collapse: collapse;
+margin-top: 10px;
+background-color: white;
+}
+
+/* Table headers */
+th{
+background-color: #003366;
+color: white;
+padding: 8px;
+}
+
+/* Table cells */
+td{
+padding: 8px;
+border: 1px solid black;
+}
+
+/* Space above lists */
+ul{
+margin-top: 10px;
+}
+
+/* Email link color */
+a{
+color: #003366;
+}

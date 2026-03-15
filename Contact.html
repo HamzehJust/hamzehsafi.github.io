@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Contact Me || 148411 - Hamzeh Moh'd Safi</title>
+
+<link rel="stylesheet" href="style.css">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Navigation Menu -->
+<nav>
+<a href="index.html">Home</a> |
+<a href="Contact.html">Contact Me</a>
+</nav>
+
+<h1>Contact Me</h1>
+
+<p>If you would like to contact me, please fill out the form below.</p>
+
+<form onsubmit=" return validateForm()">
+
+<label>Full Name:</label><br>
+<input type="text" id="name" size="40"><br><br>
+
+<label>Email Address:</label><br>
+<input type="email" id="email" size="40"><br><br>
+
+<label>Country:</label><br>
+<input type="text" id="country" size="40"><br><br>
+
+<label>Comments:</label><br>
+<textarea id="comments" rows="5" cols="40"></textarea><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+
+<script>
+
+function validateForm(){
+
+var name = document.getElementById("name").value;
+var email = document.getElementById("email").value;
+var country = document.getElementById("country").value;
+var comments = document.getElementById("comments").value;
+
+if(name == "" || email == "" || country == "" || comments == "")
+{
+alert("Please fill in all fields before submitting.");
+return false;
+}
+
+alert("Your form was submitted successfully!");
+return true;
+
+}
+
+</script>
+
+</body>
+
+</html>
+
